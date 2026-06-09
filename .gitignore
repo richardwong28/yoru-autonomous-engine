@@ -1,0 +1,23 @@
+# Environment & credentials
+.env
+*.pickle
+*_credentials.json
+*_token.json
+youtube_token.pickle
+youtube_credentials.json
+
+# Output & logs
+output/
+logs/
+data/seen_urls.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# System
+.DS_Store
+Thumbs.db

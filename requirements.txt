@@ -1,0 +1,10 @@
+# Orchestration
+# n8n is self-hosted via Docker — see docker-compose.yml
+
+# Python dependencies
+requests
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+ffmpeg-python
+edge-tts

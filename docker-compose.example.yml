@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  n8n:
+    image: n8nio/n8n
+    restart: always
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_HOST=${DOMAIN}
+      - N8N_PROTOCOL=https
+      - DB_TYPE=postgresdb
+      - DB_POSTGRESDB_HOST=n8n-postgres
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on:
+      - n8n-postgres
+
+  n8n-postgres:
+    image: postgres:15
+    restart: always
+    environment:
+      - POSTGRES_USER=n8n
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+      - POSTGRES_DB=n8n
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  edge-tts:
+    image: ghcr.io/nicoxso/edge-tts-server:latest
+    restart: always
+    ports:
+      - "5050:5050"
+
+volumes:
+  n8n_data:
+  postgres_data:
