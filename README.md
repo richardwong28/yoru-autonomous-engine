@@ -2,7 +2,7 @@
 
 Fully automated video production and publishing pipeline. Fetches breaking news from RSS feeds, generates narration scripts via LLM, renders video with TTS voiceover and stock footage, then uploads to YouTube — on a repeating schedule with zero manual intervention.
 
-**Production stats: 114 videos published, 55,900+ total views.**
+**Production stats: 100+ videos published, 48,500+ total views.**
 
 ## What it does
 
@@ -100,8 +100,11 @@ YOUTUBE_CLIENT_SECRET=
 | Edge TTS | Rp 0 (self-hosted) |
 | **Total** | **~Rp 464,000 (~$28 USD)** |
 
+
 ## Performance notes
 
 - Average CTR: 0.98% (YouTube Shorts benchmark: 5–15%) — identified as the primary growth bottleneck
 - Top performing content: breaking news with named figures or specific events in the title
 - Lowest performing: regional politics without internationally recognized names
+
+<img width="1907" height="919" alt="image" src="https://github.com/user-attachments/assets/3485ff0e-c1e0-4bfc-984e-8462476db30d" />
